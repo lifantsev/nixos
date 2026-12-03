@@ -74,6 +74,7 @@
 
                 n."niri/" = {
                     inherit d;
+                    dr = "dropdowns.nix";
                     b."binds/" = mkBinds 1 ../../niri/binds;
                     c."config/" = mkBinds 1 ../../niri/config;
                 };
