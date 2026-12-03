@@ -17,6 +17,7 @@
 
     nd = "nix develop";
     ns = "nix shell";
+    nr = "nix run";
 
     src = "exec zsh";
 
