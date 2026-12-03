@@ -9,5 +9,5 @@
         lastdir="$(lf -print-last-dir "$(xioxide paths "$1")")"
         if [ -f /tmp/lfcd ]; then e "$lastdir" ; rm /tmp/lfcd; fi
     }
-    h() { [ -z "$1" ] && $EDITOR . || $EDITOR "$(xioxide paths "$1")"; }
+    h() { if [ -z "$1" ]; then $EDITOR; else $EDITOR "$(xioxide paths "$1")"; fi; }
 ''
