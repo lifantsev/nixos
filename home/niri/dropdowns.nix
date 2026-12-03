@@ -28,6 +28,7 @@ in {
 ([ # terminal dropdowns
     { name = "term"; cmd = ""; }
     { name = "nixbuild"; cmd = "nixbuild loop"; }
+    { name = "obsidian-nvim"; cmd = "nvim -c 'cd ~/obsidian/main'"; }
     { name = "qalc"; }
     { name = "net"; }
     { name = "blue"; }

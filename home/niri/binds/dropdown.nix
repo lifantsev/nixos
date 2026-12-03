@@ -11,6 +11,7 @@
         S = drop "spotify";
         C = drop "calendar";
         B = drop "obsidian";
+        O = drop "obsidian-nvim";
         F = drop "blueferry";
 
         Q = drop "qalc";
