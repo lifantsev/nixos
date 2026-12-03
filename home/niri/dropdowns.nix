@@ -1,23 +1,23 @@
 { config, lib, ... }: let
     chromium = "chromium --js-flags=--no-decommit-pooled-pages";
 in {
-    spotify = {
-        app_id = "chrome-open.spotify.com__-Default";
-        cmd = ''${chromium} --app="https://open.spotify.com"'';
-        lazy = true;
-    };
+        spotify = {
+            app_id = "chrome-open.spotify.com__-Default";
+            cmd = ''${chromium} --app="https://open.spotify.com"'';
+            lazy = true;
+        };
 
-    calendar = {
-        app_id = "chrome-calendar.google.com__-Default";
-        cmd = ''${chromium} --app="https://calendar.google.com"'';
-        lazy = true;
-    };
+        calendar = {
+            app_id = "chrome-calendar.google.com__-Default";
+            cmd = ''${chromium} --app="https://calendar.google.com"'';
+            lazy = true;
+        };
 
-    obsidian = {
-        app_id = "md.obsidian.Obsidian";
-        cmd = ''obsidian'';
-        lazy = true;
-    };
+        obsidian = {
+            app_id = "md.obsidian.Obsidian";
+            cmd = ''obsidian'';
+            lazy = true;
+        };
 
         blueferry = {
             app_id = "io.weirdware.BlueFerry.Gtk";
@@ -32,7 +32,6 @@ in {
     { name = "qalc"; }
     { name = "net"; }
     { name = "blue"; }
-    # { name = "spotify"; cmd = "spotify_player"; lazy = true; }
 ] 
     |> map (let
         mk = attrs: let
