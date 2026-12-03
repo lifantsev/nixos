@@ -6,8 +6,7 @@
         enable = true;
 
         keybindings = {
-            "ctrl+shift+c" = "copy_to_clipboard";
-            "ctrl+shift+v" = "paste_from_clipboard";
+            "ctrl+v" = "paste_from_clipboard";
 
             "shift+up" = "scroll_line_up";
             "shift+down" = "scroll_line_down";
