@@ -16,8 +16,6 @@
             "ctrl+shift+tab" = "change_font_size all +2.0";
             "ctrl+shift+u" = "change_font_size all -2.0";
 
-            "ctrl+o" = "new_window_with_cwd";
-
             "ctrl+shift+alt+t" = let kitty_clone_cwd = pkgs.writeShellScriptBin "kitty_clone_cwd" ''
                 cd "$(kitty @ ls | jq -r ".[].tabs.[].windows.[] | select(.id == $1).foreground_processes.[].cwd" | head -n 1)"
                 kitty @ detach-window --self
@@ -72,6 +70,9 @@
 
             foreground = col.fg.h;
             background = col.bg.h;
+
+            active_border_color = col.bg.h;
+            inactive_border_color = col.bg.h;
 
             color0  = col.bg.h;
             color8  = col.t2.h;
