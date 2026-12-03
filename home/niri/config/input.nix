@@ -8,6 +8,8 @@
         keyboard = {
             repeat-delay = 160;
             repeat-rate = 60;
+
+            xkb.options = "caps:none";
         };
 
         power-key-handling.enable = false;
