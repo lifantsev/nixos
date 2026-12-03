@@ -1,4 +1,4 @@
-{ pkgs, rice, ... }: let
+{ pkgs, rice, config, ... }: let
     cursor = {
         size = 24;
         name = "apple-cursor";
@@ -24,9 +24,18 @@ in {
 
     gtk = {
         enable = true;
-        colorScheme = "dark";
 
         cursorTheme = cursor;
+
+        gtk4.theme = config.gtk.theme;
+        theme = {
+            package = (pkgs.catppuccin-gtk.override {
+                accents = [ "blue" ];
+                size = "compact";
+                variant = "mocha";
+            });
+            name = "catppuccin-mocha-blue-compact";
+        };
 
         font = {
             name = rice.font.code.full.family;
