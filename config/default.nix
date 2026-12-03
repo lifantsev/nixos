@@ -12,6 +12,7 @@
         inputs.pinentry-dropdown.nixosModules.default
         inputs.supervisor.nixosModules.default
         inputs.manager.nixosModules.default
+        inputs.blueferry.nixosModules.default
     ];
 
     nixpkgs.overlays = [(final: prev: {

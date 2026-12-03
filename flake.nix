@@ -33,6 +33,11 @@
 
         chromium-widevine.url = "github:heywoodlh/flakes?dir=chromium-widevine";
 
+        blueferry = {
+            url = "github:erikwb/blueferry";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
+
         # my flakes
         niri-bind-modes.url = "github:lifantsev/niri-bind-modes";
 

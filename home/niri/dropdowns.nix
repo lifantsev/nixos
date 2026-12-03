@@ -19,8 +19,13 @@ in {
         lazy = true;
     };
 
-} // # terminal dropdowns
-([
+        blueferry = {
+            app_id = "io.weirdware.BlueFerry.Gtk";
+            cmd = ''blueferry-gtk'';
+            lazy = true;
+        };
+    } //
+([ # terminal dropdowns
     { name = "term"; cmd = ""; }
     { name = "nixbuild"; cmd = "nixbuild loop"; }
     { name = "qalc"; }

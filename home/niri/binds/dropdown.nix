@@ -11,6 +11,7 @@
         S = drop "spotify";
         C = drop "calendar";
         B = drop "obsidian";
+        F = drop "blueferry";
 
         Q = drop "qalc";
         N = drop "nixbuild";

@@ -4,6 +4,8 @@
     programs.hyprland.enable = true;
     programs.niri.enable = true;
 
+    services.blueferry.enable = true;
+
     security.rtkit.enable = true;
     services.pipewire = {
         enable = true;
